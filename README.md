@@ -1,6 +1,6 @@
-# Android ROM for DigitalPlat Desktop
+# DigitalPlat Desktop Android ROM
 
-Download the [latest release](https://github.com/DigitalPlatDev/Android-ROM/releases/latest) to provision a new Android 17 virtual device. The archive includes the browser runtime, kernel, EROFS image, stock snapshot, DigitalPlat factory template and license notices. It is intended for DigitalPlat Desktop, not for flashing a physical phone.
+Download the [latest release](https://github.com/DigitalPlatDev/DigitalPlat-Desktop-Android-ROM/releases/latest) to provision a new Android 17 virtual device. The archive includes the browser runtime, kernel, EROFS image, stock snapshot, DigitalPlat factory template and license notices. It is intended for DigitalPlat Desktop, not for flashing a physical phone.
 
 The available profile uses four virtual CPUs, 2 GiB of guest RAM and a 1080 × 1920 display. Existing devices keep their own snapshots.
 
